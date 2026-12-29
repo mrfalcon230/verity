@@ -1,0 +1,42 @@
+# --- never publish anything that came from a real project -----------------
+# Targets: the bundled labs and any copy of a user's project
+targets/
+lab/
+lab-*/
+*-src/
+*-src-*/
+*-app/
+*-app-*/
+*-source/
+vendor-part-*
+
+# Source archives
+*.zip
+*.tgz
+*.tar
+*.tar.gz
+*.7z
+
+# Run output: reports, evidence, screenshots
+runs/
+evidence/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Local noise
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

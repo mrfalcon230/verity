@@ -1,0 +1,78 @@
+{
+  "note_ar": "كل نمط هنا مستخرج من مصدر منشور اتقرأ في التشغيل ده (العنوان والتاريخ من الصفحة نفسها). مفيش مصدر متخيّل.",
+  "note_en": "Each pattern is derived from a published source fetched during this run; titles and dates are read from the page itself.",
+  "sources": [
+    {
+      "id": "portswigger-race-2023",
+      "title": "Smashing the state machine: the true potential of web race conditions",
+      "publisher": "PortSwigger Research",
+      "published": "2023-08-09",
+      "url": "https://portswigger.net/research/smashing-the-state-machine"
+    },
+    {
+      "id": "portswigger-logic",
+      "title": "Business logic vulnerabilities",
+      "publisher": "PortSwigger Web Security Academy",
+      "published": "undated academy page (fetched 2026-12-29)",
+      "url": "https://portswigger.net/web-security/logic-flaws"
+    },
+    {
+      "id": "owasp-wstg-logic",
+      "title": "WSTG - Business Logic Testing",
+      "publisher": "OWASP Web Security Testing Guide",
+      "published": "undated living document (fetched 2026-12-29)",
+      "url": "https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/10-Business_Logic_Testing/"
+    },
+    {
+      "id": "portswigger-top10-2023",
+      "title": "Top 10 web hacking techniques of 2023",
+      "publisher": "PortSwigger Research",
+      "published": "2024-02-19",
+      "url": "https://portswigger.net/research/top-10-web-hacking-techniques-of-2023"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "ordering-assumption",
+      "assumption": "the steps of a flow always happen in order",
+      "hypothesis": "calling step N without step N-1 still creates the state step N-1 was supposed to create",
+      "test": "call the later step directly with an empty cart / no prior call, then look for a created object",
+      "source": "portswigger-logic"
+    },
+    {
+      "id": "field-immutability",
+      "assumption": "fields like role, status, balance, verified are set by the server only",
+      "hypothesis": "sending those fields in a create/update payload persists them",
+      "test": "add role=admin, status=1, email_verified=1, balance=9999 to the payload and read the value back",
+      "source": "owasp-wstg-logic"
+    },
+    {
+      "id": "atomicity",
+      "assumption": "two identical requests arrive one after the other",
+      "hypothesis": "two concurrent identical requests both pass the check and both apply the effect",
+      "test": "fire the same state-changing request twice at the same instant and count the effects",
+      "source": "portswigger-race-2023"
+    },
+    {
+      "id": "single-point-sanitisation",
+      "assumption": "every input goes through the same filter",
+      "hypothesis": "the same payload through a different content type (JSON vs form) skips the filter",
+      "test": "send the payload as form data, as JSON and in the query string, then compare what was stored",
+      "source": "owasp-wstg-logic"
+    },
+    {
+      "id": "role-confusion",
+      "assumption": "a role check on the UI also exists on the server for that object",
+      "hypothesis": "a normal user's token reaches an admin-only route or another tenant's object",
+      "test": "call admin routes and foreign object ids with a low-privilege token",
+      "source": "portswigger-top10-2023"
+    },
+    {
+      "id": "numeric-boundaries",
+      "assumption": "quantities and amounts are positive and sane",
+      "hypothesis": "a negative or zero quantity/price is accepted and changes the total",
+      "test": "send -1, 0, 1e9 and 0.01 in amount/quantity fields and compare the resulting object",
+      "source": "portswigger-logic"
+    }
+  ]
+}

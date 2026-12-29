@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verity"
+version = "3.0.0"
+description = "Proof-first security: a local red/blue duel that proves every finding and every fix."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Verity contributors" }]
+dependencies = []
+
+[project.scripts]
+verity = "verity.cli:main"
+
+[tool.setuptools]
+packages = ["verity", "verity.layers"]

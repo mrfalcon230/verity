@@ -1,0 +1,10 @@
+# Verity V3 runs on the Python 3 standard library only - nothing to install.
+# Python >= 3.10 (uses PEP 604 unions and dataclasses).
+#
+# Optional, only for the pieces that shell out:
+#   - Google Chrome / Chromium  -> screenshot proof (verity/shot.py)
+#   - php + composer            -> running a PHP/Laravel target
+#   - node                      -> running a Node target
+#
+# The lab pins PyYAML 5.3.1 on purpose (CVE-2020-14343 demo); it is vendored under
+# targets/lab/vendor, so no install step is needed either.

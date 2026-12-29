@@ -1,0 +1,1274 @@
+# INDEX — skills library
+
+1210 skills vendored locally, in 12 sections.
+Machine-readable index: `knowledge/skills-library/index.json`. Add more: `python3 -m verity skills add <repo> <path>`.
+
+## anti-ai-trace (9)
+
+| Skill | Source | License |
+|---|---|---|
+| `anti-ai-design-patterns` | plugin87/full-stack-design-skills | MIT |
+| `black-humor-writing` | renky1025/agent-skills | MIT |
+| `de-ai-writing` | renky1025/agent-skills | MIT |
+| `frontend-engineering` | dragonGR/claude-skills | MIT |
+| `human-commit` | b4r7x/agent-skills | MIT |
+| `human-writing` | dragonGR/claude-skills | MIT |
+| `humanize-readme` | b4r7x/agent-skills | MIT |
+| `novel-writing` | renky1025/agent-skills | MIT |
+| `react-senior-guide` | b4r7x/agent-skills | MIT |
+
+## build (117)
+
+| Skill | Source | License |
+|---|---|---|
+| `ai-loop-breaker` | getshipready/ship-ready-skills | MIT |
+| `analytics-and-funnel` | getshipready/ship-ready-skills | MIT |
+| `analyzing-campaign-attribution-evidence` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-cloud-storage-access-patterns` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-docker-container-forensics` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-golang-malware-with-ghidra` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-linux-elf-malware` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-macro-malware-in-office-documents` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-malicious-pdf-with-peepdf` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-memory-dumps-with-volatility` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-network-traffic-for-incidents` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-pdf-malware-with-pdfid` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-prefetch-files-for-execution-history` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-slack-space-and-file-system-artifacts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `backend` | transilienceai/communitytools | MIT |
+| `build-check` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `building-adversary-infrastructure-tracking-system` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-automated-malware-submission-pipeline` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-c2-infrastructure-with-sliver-framework` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-c2-redirector-infrastructure` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-cloud-siem-with-sentinel` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-detection-rule-with-splunk-spl` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-detection-rules-with-sigma` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-devsecops-pipeline-with-gitlab-ci` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-identity-federation-with-saml-azure-ad` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-identity-governance-lifecycle-process` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-incident-response-dashboard` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-incident-response-playbook` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-incident-timeline-with-timesketch` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-ioc-defanging-and-sharing-pipeline` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-ioc-enrichment-pipeline-with-opencti` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-malware-incident-communication-template` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-patch-tuesday-response-process` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-phishing-reporting-button-workflow` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-ransomware-playbook-with-cisa-framework` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-red-team-c2-infrastructure-with-havoc` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-role-mining-for-rbac-optimization` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-soc-escalation-matrix` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-soc-metrics-and-kpi-tracking` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-soc-playbook-for-ransomware` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-super-timelines-with-plaso` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-threat-actor-profile-from-osint` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-threat-feed-aggregation-with-misp` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-threat-hunt-hypothesis-framework` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-threat-intelligence-enrichment-in-splunk` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-threat-intelligence-feed-integration` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-threat-intelligence-platform` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `collecting-volatile-evidence-from-compromised-host` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-cloud-incident-response` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-malware-incident-response` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-phishing-incident-response` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-post-incident-lessons-learned` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-social-engineering-pretext-call` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-host-based-intrusion-detection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-hsm-for-key-storage` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-pfsense-firewall-rules` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-aws-credential-exposure-with-trufflehog` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-azure-lateral-movement` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-azure-service-principal-abuse` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-azure-storage-account-misconfigurations` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-entra-offensive-tools-in-graph-logs` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-insider-threat-with-ueba` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-malicious-npm-packages` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-misconfigured-azure-storage` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-mobile-malware-behavior` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-suspicious-powershell-execution` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `env-var-inventory` | getshipready/ship-ready-skills | MIT |
+| `escaping-containers-to-host` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `fleet-hunting-with-velociraptor` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `generating-forensic-timelines-with-hayabusa` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-anomalous-powershell-execution` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-cobalt-strike-beacons` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-aws-macie-for-data-classification` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-cisa-zero-trust-maturity-model` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-cloud-dlp-for-data-protection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-code-signing-for-artifacts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-conditional-access-policies-azure-ad` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-container-network-policies-with-calico` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-data-loss-prevention-with-microsoft-purview` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-envelope-encryption-with-aws-kms` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-mobile-application-management` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-nerc-cip-compliance-controls` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-network-access-control-with-cisco-ise` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-network-policies-for-kubernetes` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-network-traffic-baselining` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-ot-incident-response-playbook` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-pam-for-database-access` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-patch-management-for-ot-systems` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-pci-dss-compliance-controls` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-scim-provisioning-with-okta` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-soar-playbook-for-phishing` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-soar-playbook-with-palo-alto-xsoar` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-threat-intelligence-lifecycle-management` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-ticketing-system-for-incidents` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-velociraptor-for-ir-collection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `integration-builder` | soyenriquerocha/agente-pagokit | MIT |
+| `legal-pages-draft` | getshipready/ship-ready-skills | MIT |
+| `let-fate-decide` | trailofbits/skills | CC-BY-SA-4.0 |
+| `migrate-orjson-to-meteorjson` | trailofbits/skills | CC-BY-SA-4.0 |
+| `migrating-to-post-quantum-cryptography` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `modern-python` | trailofbits/skills | CC-BY-SA-4.0 |
+| `modernize` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `open-sourcing` | trailofbits/skills | CC-BY-SA-4.0 |
+| `recovering-deleted-files-with-photorec` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `relaying-ntlm-for-adcs-esc8` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `report-writing` | awarexone/Agentic-Bug-Hunter | MIT |
+| `reverse-engineering-android-malware-with-jadx` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `scanning-containers-with-trivy-in-cicd` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `scanning-docker-images-with-trivy` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `schema-to-migrations` | getshipready/ship-ready-skills | MIT |
+| `slicing-code-context` | trailofbits/skills | CC-BY-SA-4.0 |
+| `social-engineering` | transilienceai/communitytools | MIT |
+| `spa-hosting-rewrites` | getshipready/ship-ready-skills | MIT |
+| `storage-bucket-lockdown` | getshipready/ship-ready-skills | MIT |
+| `triage-validation` | awarexone/Agentic-Bug-Hunter | MIT |
+| `vercel-build-fix` | getshipready/ship-ready-skills | MIT |
+| `verifying-build-provenance-with-slsa-sigstore` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+
+## design (26)
+
+| Skill | Source | License |
+|---|---|---|
+| `banner-design` | nextlevelbuilder/ui-ux-pro-max-skill | MIT |
+| `brand` | nextlevelbuilder/ui-ux-pro-max-skill | MIT |
+| `configuring-network-segmentation-with-vlans` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `crypto-protocol-diagram` | trailofbits/skills | CC-BY-SA-4.0 |
+| `deobfuscating-javascript-malware` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `design` | nextlevelbuilder/ui-ux-pro-max-skill | MIT |
+| `design-consultation` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `design-html` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `design-motion` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `design-shotgun` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `design-system` | nextlevelbuilder/ui-ux-pro-max-skill | MIT |
+| `design-taste` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `designing-adversary-engagement-with-mitre-engage` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-typosquatting-packages` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `gstack-openclaw-office-hours` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `implementing-end-to-end-encryption-for-messaging` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-gdpr-data-protection-controls` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-privileged-access-workstation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-siem-use-cases-for-detection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `ios-design-review` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `office-hours` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `plan-design-review` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `slides` | nextlevelbuilder/ui-ux-pro-max-skill | MIT |
+| `transilience-report-style` | transilienceai/communitytools | MIT |
+| `ui-styling` | nextlevelbuilder/ui-ux-pro-max-skill | MIT |
+| `ui-ux-pro-max` | nextlevelbuilder/ui-ux-pro-max-skill | MIT |
+
+## engineering (197)
+
+| Skill | Source | License |
+|---|---|---|
+| `achieving-cmmc-level-2-compliance` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `ai-ide-code-exec` | Mindgard/ai-ide-skills | CC-BY-SA-4.0 |
+| `ai-ide-data-exfil` | Mindgard/ai-ide-skills | CC-BY-SA-4.0 |
+| `ai-ide-recon` | Mindgard/ai-ide-skills | CC-BY-SA-4.0 |
+| `analyzing-active-directory-acl-abuse` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-bootkit-and-rootkit-samples` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-cobalt-strike-beacon-configuration` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-command-and-control-communication` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-cyber-kill-chain` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-dns-logs-for-exfiltration` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-linux-kernel-rootkits` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-lnk-file-and-jump-list-artifacts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-malware-behavior-with-cuckoo-sandbox` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-malware-persistence-with-autoruns` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-malware-sandbox-evasion-techniques` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-mft-for-deleted-file-recovery` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-network-covert-channels-in-malware` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-network-flow-data-with-netflow` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-network-traffic-of-malware` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-network-traffic-with-wireshark` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-powershell-script-block-logging` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-ransomware-encryption-mechanisms` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-threat-intelligence-feeds` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-threat-landscape-with-misp` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-tls-certificate-transparency-logs` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-usb-device-connection-history` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-windows-lnk-files-for-artifacts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-windows-prefetch-with-python` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-windows-registry-for-artifacts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-windows-shellbag-artifacts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `audit` | pbakaus/impeccable | MIT |
+| `automating-ioc-enrichment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `azure-security-keyvault-keys-dotnet` | microsoft/skills | MIT |
+| `azure-security-keyvault-keys-java` | microsoft/skills | MIT |
+| `azure-security-keyvault-secrets-java` | microsoft/skills | MIT |
+| `backend-architecture` | dragonGR/claude-skills | MIT |
+| `beta` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `browse` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `bug-chaining` | awarexone/Agentic-Bug-Hunter | MIT |
+| `captain` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `chrome-mcp-troubleshooting` | trailofbits/skills | CC-BY-SA-4.0 |
+| `codeql` | trailofbits/skills | CC-BY-SA-4.0 |
+| `collecting-indicators-of-compromise` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `collecting-open-source-intelligence` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `complexity-killer` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `conducting-cyber-risk-assessment-with-nist-800-30` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-gdpr-compliance-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-aws-verified-access-for-ztna` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-identity-aware-proxy-with-google-iap` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-windows-defender-advanced-settings` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-zscaler-private-access-for-ztna` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `containing-active-breach` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `context-restore` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `context-save` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `correlation` | transilienceai/communitytools | MIT |
+| `cve-risk-score` | transilienceai/communitytools | MIT |
+| `database-engineering` | dragonGR/claude-skills | MIT |
+| `deslop-shared-libs` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `detecting-aws-cloudtrail-anomalies` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-aws-iam-privilege-escalation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-command-and-control-over-dns` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-compromised-cloud-credentials` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-container-drift-at-runtime` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-container-escape-attempts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-container-escape-with-falco-rules` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-container-runtime-threats-with-falco` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-evasion-techniques-in-endpoint-logs` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-exfiltration-over-dns-with-zeek` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-fileless-malware-techniques` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-golden-ticket-forgery` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-insider-data-exfiltration-via-dlp` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-insider-threat-behaviors` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-lateral-movement-in-network` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-lateral-movement-with-splunk` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-lateral-movement-with-zeek` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-living-off-the-land-with-lolbas` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-network-scanning-with-ids-signatures` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-port-scanning-with-fail2ban` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-privilege-escalation-in-kubernetes-pods` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-process-hollowing-technique` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-ransomware-encryption-behavior` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-ransomware-precursors-in-network` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-rootkit-activity` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-s3-data-exfiltration-attempts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-service-account-abuse` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-shadow-api-endpoints` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-t1003-credential-dumping-with-edr` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-t1548-abuse-elevation-control-mechanism` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `diagram` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `diagramming-code` | trailofbits/skills | CC-BY-SA-4.0 |
+| `document-generate` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `document-release` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `enumerating-cloud-with-cloudfox` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `evaluating-threat-intelligence-platforms` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `extracting-config-from-agent-tesla-rat` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `extracting-iocs-from-malware-samples` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `extracting-memory-artifacts-with-rekall` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `extracting-windows-event-logs-artifacts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `generating-threat-intelligence-reports` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `golden` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `graders` | trailofbits/skills | CC-BY-SA-4.0 |
+| `graph-evolution` | trailofbits/skills | CC-BY-SA-4.0 |
+| `hackernews-frontpage` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `hackthebox` | transilienceai/communitytools | MIT |
+| `hunting-advanced-persistent-threats` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-beaconing-with-frequency-analysis` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-command-and-control-beaconing` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-dcom-lateral-movement` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-defense-evasion-via-timestomping` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-dns-based-persistence` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-dns-tunneling-with-zeek` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-lateral-movement-via-wmi` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-living-off-the-cloud-techniques` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-living-off-the-land-binaries` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-lolbins-execution-in-endpoint-logs` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-persistence-mechanisms-in-windows` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-registry-persistence-mechanisms` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-registry-run-key-persistence` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-anti-ransomware-group-policy` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-api-abuse-detection-with-rate-limiting` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-api-rate-limiting-and-throttling` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-api-threat-protection-with-apigee` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-application-whitelisting-with-applocker` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-aws-config-rules-for-compliance` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-azure-ad-privileged-identity-management` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-azure-defender-for-cloud` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-beyondcorp-zero-trust-access-model` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-container-image-minimal-base-with-distroless` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-ddos-mitigation-with-cloudflare` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-device-posture-assessment-in-zero-trust` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-diamond-model-analysis` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-disk-encryption-with-bitlocker` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-endpoint-dlp-controls` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-gdpr-data-subject-access-request` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-google-workspace-sso-configuration` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-just-in-time-access-provisioning` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-kubernetes-network-policy-with-calico` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-log-forwarding-with-fluentd` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-log-integrity-with-blockchain` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-memory-protection-with-dep-aslr` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-network-segmentation-for-ot` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-opa-gatekeeper-for-policy-enforcement` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-policy-as-code-with-open-policy-agent` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-purdue-model-network-segmentation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-ransomware-kill-switch-detection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-rsa-key-pair-management` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-saml-sso-with-okta` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-siem-correlation-rules-for-apt` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-siem-use-case-tuning` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-stix-taxii-feed-integration` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-syslog-centralization-with-rsyslog` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `intercepting-mobile-traffic-with-burpsuite` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `investigating-insider-threat-indicators` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `ios-fix` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `issue_template` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `learn` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `make-pdf` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `managing-cloud-identity-with-okta` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `managing-third-party-vendor-risk` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `mcp-config-poisoning` | Mindgard/ai-ide-skills | CC-BY-SA-4.0 |
+| `merge-queue` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `omni-killchain` | awarexone/Agentic-Bug-Hunter | MIT |
+| `pair-agent` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `pii-hunter` | awarexone/Agentic-Bug-Hunter | MIT |
+| `port` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `post-patch-validation` | trailofbits/skills | CC-BY-SA-4.0 |
+| `profiling-threat-actor-groups` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `protect-with-password` | transilienceai/communitytools | MIT |
+| `release-audit` | b4r7x/agent-skills | MIT |
+| `remediating-s3-bucket-misconfiguration` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `reverse-engineering-dotnet-malware-with-dnspy` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `reverse-engineering-ios-app-with-frida` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `reverse-engineering-malware-with-ghidra` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `reverse-engineering-ransomware-encryption-routine` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `reverse-engineering-rust-malware` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `runaway-stopper` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `sarif-parsing` | trailofbits/skills | CC-BY-SA-4.0 |
+| `scanning-container-images-with-grype` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `scanning-iac-and-images-with-trivy` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `scanning-kubernetes-manifests-with-kubesec` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `script-generator` | transilienceai/communitytools | MIT |
+| `security-surface-audit` | b4r7x/agent-skills | MIT |
+| `semgrep` | trailofbits/skills | CC-BY-SA-4.0 |
+| `setup-gbrain` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `skill-security-check` | renky1025/agent-skills | MIT |
+| `skill-update` | transilienceai/communitytools | MIT |
+| `skillify` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `sync-gbrain` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `templates` | trailofbits/skills | CC-BY-SA-4.0 |
+| `terminal-filter-bypass` | Mindgard/ai-ide-skills | CC-BY-SA-4.0 |
+| `tracking-threat-actor-infrastructure` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `trailmark-summary` | trailofbits/skills | CC-BY-SA-4.0 |
+| `triaging-windows-with-kape` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `unfreeze` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `using-superpowers` | obra/superpowers | MIT |
+| `validate-bug` | trailofbits/skills | CC-BY-SA-4.0 |
+| `write-skill` | garrytan/gstack | MIT (per-component notes in licenses/) |
+
+## frontend-ui (25)
+
+| Skill | Source | License |
+|---|---|---|
+| `accessibility` | dragonGR/claude-skills | MIT |
+| `accessibility-engineering` | addyosmani/agent-skills | MIT |
+| `ai-code-audit` | dragonGR/claude-skills | MIT |
+| `api-and-interface-design` | addyosmani/agent-skills | MIT |
+| `audit-toolkit` | b4r7x/agent-skills | MIT |
+| `code-audit` | b4r7x/agent-skills | MIT |
+| `curriculum-design` | renky1025/agent-skills | MIT |
+| `design-fundamentals` | plugin87/full-stack-design-skills | MIT |
+| `design-md-extractor` | renky1025/agent-skills | MIT |
+| `design-systems-architecture` | plugin87/full-stack-design-skills | MIT |
+| `design-to-code-workflow` | plugin87/full-stack-design-skills | MIT |
+| `design-tokens-system` | plugin87/full-stack-design-skills | MIT |
+| `frontend-design-review` | microsoft/skills | MIT |
+| `frontend-framework-guide` | plugin87/full-stack-design-skills | MIT |
+| `frontend-ui-dark-ts` | microsoft/skills | MIT |
+| `frontend-ui-engineering` | addyosmani/agent-skills | MIT |
+| `image-design` | renky1025/agent-skills | MIT |
+| `inclusive-design-patterns` | plugin87/full-stack-design-skills | MIT |
+| `mcp-builder` | microsoft/skills | MIT |
+| `obsidian-kb-builder` | renky1025/agent-skills | MIT |
+| `react-design-patterns` | b4r7x/agent-skills | MIT |
+| `responsive-universal-design` | plugin87/full-stack-design-skills | MIT |
+| `security-and-hardening` | addyosmani/agent-skills | MIT |
+| `ui-widget-developer` | microsoft/skills | MIT |
+| `web-accessibility-a11y` | plugin87/full-stack-design-skills | MIT |
+
+## payloads (36)
+
+| Skill | Source | License |
+|---|---|---|
+| `address-sanitizer` | trailofbits/skills | CC-BY-SA-4.0 |
+| `aflpp` | trailofbits/skills | CC-BY-SA-4.0 |
+| `analyzing-cobaltstrike-malleable-c2-profiles` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-powershell-empire-artifacts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `atheris` | trailofbits/skills | CC-BY-SA-4.0 |
+| `cargo-fuzz` | trailofbits/skills | CC-BY-SA-4.0 |
+| `coercing-authentication-with-coercer-petitpotam` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-spearphishing-simulation-campaign` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `coverage-analysis` | trailofbits/skills | CC-BY-SA-4.0 |
+| `credential-attack` | awarexone/Agentic-Bug-Hunter | MIT |
+| `deobfuscating-powershell-obfuscated-malware` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-ai-model-prompt-injection-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-dns-exfiltration-with-dns-query-analysis` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-rdp-brute-force-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-smb-vulnerabilities-with-metasploit` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-sql-injection-with-sqlmap` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-vulnerabilities-with-metasploit-framework` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `fuzzing-dictionary` | trailofbits/skills | CC-BY-SA-4.0 |
+| `fuzzing-obstacles` | trailofbits/skills | CC-BY-SA-4.0 |
+| `genotoxic` | trailofbits/skills | CC-BY-SA-4.0 |
+| `harness-writing` | trailofbits/skills | CC-BY-SA-4.0 |
+| `implementing-fuzz-testing-in-cicd-with-aflplusplus` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `libafl` | trailofbits/skills | CC-BY-SA-4.0 |
+| `libfuzzer` | trailofbits/skills | CC-BY-SA-4.0 |
+| `ossfuzz` | trailofbits/skills | CC-BY-SA-4.0 |
+| `patt-fetcher` | transilienceai/communitytools | MIT |
+| `performing-api-fuzzing-with-restler` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-dns-enumeration-and-zone-transfer` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-fuzzing-with-aflplusplus` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `property-based-testing` | trailofbits/skills | CC-BY-SA-4.0 |
+| `ruzzy` | trailofbits/skills | CC-BY-SA-4.0 |
+| `secure-workflow-guide` | trailofbits/skills | CC-BY-SA-4.0 |
+| `security-arsenal` | awarexone/Agentic-Bug-Hunter | MIT |
+| `session-bugs` | getshipready/ship-ready-skills | MIT |
+| `ti-ingest` | transilienceai/communitytools | MIT |
+| `web2-recon` | awarexone/Agentic-Bug-Hunter | MIT |
+
+## payment (17)
+
+| Skill | Source | License |
+|---|---|---|
+| `analyzing-api-gateway-access-logs` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-ransomware-payment-wallets` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-spearphishing-with-email-gateway` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-wmi-persistence` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `entitlements-table` | getshipready/ship-ready-skills | MIT |
+| `hunting-for-persistence-via-wmi-subscriptions` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `payment-advisor` | soyenriquerocha/agente-pagokit | MIT |
+| `payment-migrator` | soyenriquerocha/agente-pagokit | MIT |
+| `performing-entitlement-review-with-sailpoint-iiq` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `project-analyzer` | soyenriquerocha/agente-pagokit | MIT |
+| `stripe-checkout-server` | getshipready/ship-ready-skills | MIT |
+| `stripe-go-live` | getshipready/ship-ready-skills | MIT |
+| `stripe-subscription-lifecycle` | getshipready/ship-ready-skills | MIT |
+| `stripe-webhook-verify` | getshipready/ship-ready-skills | MIT |
+| `subscription-lifecycle` | soyenriquerocha/agente-pagokit | MIT |
+| `usage-credits-billing` | getshipready/ship-ready-skills | MIT |
+| `webhook-verifier` | soyenriquerocha/agente-pagokit | MIT |
+
+## performance (149)
+
+| Skill | Source | License |
+|---|---|---|
+| `analyzing-browser-forensics-with-hindsight` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-disk-image-with-autopsy` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-memory-forensics-with-lime-and-volatility` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-packed-malware-with-upx-unpacker` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-windows-amcache-artifacts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `auditing-cloud-with-cis-benchmarks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `benchmark` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `benchmark-models` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `benchmarking-kubernetes-with-kube-bench` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `bundle-diet` | getshipready/ship-ready-skills | MIT |
+| `conducting-memory-forensics-with-volatility` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-microsegmentation-for-zero-trust` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-beaconing-patterns-with-zeek` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-data-and-model-poisoning` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `dimensional-analysis` | trailofbits/skills | CC-BY-SA-4.0 |
+| `extracting-browser-history-artifacts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `extracting-credentials-from-memory-dump` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `frontend` | transilienceai/communitytools | MIT |
+| `hunting-bootkits-in-efi-system-partition` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-evtx-with-chainsaw` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-data-exfiltration-indicators` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `image-optimization` | getshipready/ship-ready-skills | MIT |
+| `implementing-cloud-workload-protection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `index-advisor` | getshipready/ship-ready-skills | MIT |
+| `lighthouse-triage` | getshipready/ship-ready-skills | MIT |
+| `modeling-threats-with-opencti` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `n-plus-one-fix` | getshipready/ship-ready-skills | MIT |
+| `operationalizing-misp-threat-feeds` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `parsing-artifacts-with-eric-zimmerman-tools` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-access-recertification-with-saviynt` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-access-review-and-certification` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-active-directory-bloodhound-analysis` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-active-directory-compromise-investigation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-active-directory-penetration-test` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-adversary-in-the-middle-phishing-detection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ai-driven-osint-correlation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-alert-triage-with-elastic-siem` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-android-app-static-analysis-with-mobsf` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-api-inventory-and-discovery` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-api-rate-limiting-bypass` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-asset-criticality-scoring-for-vulns` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-automated-malware-analysis-with-cape` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-aws-account-enumeration-with-scout-suite` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-aws-privilege-escalation-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-brand-monitoring-for-impersonation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-cloud-asset-inventory-with-cartography` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-cloud-forensics-investigation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-cloud-forensics-with-aws-cloudtrail` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-cloud-incident-containment-procedures` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-cloud-log-forensics-with-athena` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-cloud-native-forensics-with-falco` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-cloud-native-threat-hunting-with-aws-detective` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-cloud-penetration-testing-with-pacu` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-cloud-storage-forensic-acquisition` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-container-escape-detection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-credential-access-with-lazagne` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-cryptographic-audit-of-application` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-cve-prioritization-with-kev-catalog` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-dark-web-monitoring-for-threats` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-deception-technology-deployment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-directory-traversal-testing` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-disk-forensics-investigation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-dmarc-policy-enforcement-rollout` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-dns-tunneling-detection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-dynamic-analysis-of-android-app` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-dynamic-analysis-with-any-run` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-endpoint-forensics-investigation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-external-network-penetration-test` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-false-positive-reduction-in-siem` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-file-carving-with-foremost` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-firmware-extraction-with-binwalk` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-firmware-malware-analysis` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-gcp-penetration-testing-with-gcpbucketbrute` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-hash-cracking-with-hashcat` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ics-asset-discovery-with-claroty` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-indicator-lifecycle-management` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-initial-access-with-evilginx3` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-insider-threat-investigation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ioc-enrichment-automation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ip-reputation-analysis-with-shodan` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-kubernetes-cis-benchmark-with-kube-bench` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-kubernetes-penetration-testing` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-lateral-movement-detection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-lateral-movement-with-wmiexec` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-linux-log-forensics-investigation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-log-analysis-for-forensic-investigation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-log-source-onboarding-in-siem` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-malware-hash-enrichment-with-virustotal` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-malware-ioc-extraction` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-malware-persistence-investigation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-malware-triage-with-yara` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-memory-forensics-with-volatility3` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-memory-forensics-with-volatility3-plugins` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-mobile-app-certificate-pinning-bypass` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-mobile-device-forensics-with-cellebrite` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-network-forensics-with-wireshark` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-network-packet-capture-analysis` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-network-traffic-analysis-with-tshark` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-network-traffic-analysis-with-zeek` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-nist-csf-maturity-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-open-source-intelligence-gathering` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-osint-with-spiderfoot` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-paste-site-monitoring-for-credentials` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-phishing-simulation-with-gophish` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-physical-intrusion-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-post-quantum-cryptography-migration` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-privacy-impact-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-privilege-escalation-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-privilege-escalation-on-linux` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-privileged-account-access-review` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-privileged-account-discovery` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-purple-team-atomic-testing` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-purple-team-exercise` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ransomware-response` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ransomware-tabletop-exercise` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-red-team-phishing-with-gophish` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-red-team-with-covenant` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-sca-dependency-scanning-with-snyk` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-service-account-audit` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-service-account-credential-rotation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-soc-tabletop-exercise` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-soc2-type2-audit-preparation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-sqlite-database-forensics` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ssl-certificate-lifecycle-management` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ssl-tls-inspection-configuration` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-static-malware-analysis-with-pe-studio` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-steganography-detection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-subdomain-enumeration-with-subfinder` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-thick-client-application-penetration-test` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-threat-emulation-with-atomic-red-team` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-threat-hunting-with-elastic-siem` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-threat-hunting-with-yara-rules` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-threat-intelligence-sharing-with-misp` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-threat-landscape-assessment-for-sector` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-threat-modeling-with-owasp-threat-dragon` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-timeline-reconstruction-with-plaso` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-user-behavior-analytics` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-web-application-firewall-bypass` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-web-application-penetration-test` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-web-application-scanning-with-nikto` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-wifi-password-cracking-with-aircrack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-windows-artifact-analysis-with-eric-zimmerman-tools` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-wireless-network-penetration-test` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-yara-rule-development-for-detection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `pr-improver` | trailofbits/skills | CC-BY-SA-4.0 |
+| `processing-stix-taxii-feeds` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `scanning-network-with-nmap-advanced` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `token-integration-analyzer` | trailofbits/skills | CC-BY-SA-4.0 |
+| `web-app-logic` | transilienceai/communitytools | MIT |
+
+## planning (40)
+
+| Skill | Source | License |
+|---|---|---|
+| `add-community-extension` | github/spec-kit | MIT |
+| `alpha` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `analyzing-ransomware-network-indicators` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-uefi-bootkit-persistence` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `autoplan` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `brainstorming` | obra/superpowers | MIT |
+| `detecting-malicious-scheduled-tasks-with-sysmon` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-modbus-protocol-anomalies` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-network-anomalies-with-zeek` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `devcontainer-setup` | trailofbits/skills | CC-BY-SA-4.0 |
+| `dispatching-parallel-agents` | obra/superpowers | MIT |
+| `eval-plan` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `executing-phishing-simulation-campaign` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `executing-plans` | obra/superpowers | MIT |
+| `executing-red-team-engagement-planning` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `executing-red-team-exercise` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `fixtures` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `github-triage` | trailofbits/skills | CC-BY-SA-4.0 |
+| `goal-prompt` | trailofbits/skills | CC-BY-SA-4.0 |
+| `gstack-openclaw-retro` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `gstack-plan` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `hunting-for-scheduled-task-persistence` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-startup-folder-persistence` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-suspicious-scheduled-tasks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-unusual-service-installations` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-semgrep-for-custom-sast-rules` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `interpreting-culture-index` | trailofbits/skills | CC-BY-SA-4.0 |
+| `managing-intelligence-lifecycle` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `plan-ceo-review` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `plan-devex-review` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `plan-eng-review` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `plan-tune` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `retro` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `rollback-plan` | getshipready/ship-ready-skills | MIT |
+| `skill-prune` | transilienceai/communitytools | MIT |
+| `spec` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `spec-to-code-compliance` | trailofbits/skills | CC-BY-SA-4.0 |
+| `subagent-driven-development` | obra/superpowers | MIT |
+| `using-git-worktrees` | obra/superpowers | MIT |
+| `writing-plans` | obra/superpowers | MIT |
+
+## quality (60)
+
+| Skill | Source | License |
+|---|---|---|
+| `acquiring-disk-image-with-dd-and-dcfldd` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `add-regression-tests` | getshipready/ship-ready-skills | MIT |
+| `adjudicate-regression` | trailofbits/skills | CC-BY-SA-4.0 |
+| `ai-threat-testing` | transilienceai/communitytools | MIT |
+| `assessing-vector-and-embedding-weaknesses` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `bug-repro-first` | getshipready/ship-ready-skills | MIT |
+| `cloud-pentest` | awarexone/Agentic-Bug-Hunter | MIT |
+| `code-maturity-assessor` | trailofbits/skills | CC-BY-SA-4.0 |
+| `conducting-cloud-penetration-testing` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-internal-network-penetration-test` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-mobile-app-penetration-test` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-network-penetration-test` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-social-engineering-penetration-test` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-wireless-network-penetration-test` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `constant-time-testing` | trailofbits/skills | CC-BY-SA-4.0 |
+| `coordination` | transilienceai/communitytools | MIT |
+| `dwarf-expert` | trailofbits/skills | CC-BY-SA-4.0 |
+| `essential-tools` | transilienceai/communitytools | MIT |
+| `gstack-upgrade` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `guidelines-advisor` | trailofbits/skills | CC-BY-SA-4.0 |
+| `hackerone` | transilienceai/communitytools | MIT |
+| `health` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `hunt-regressions` | trailofbits/skills | CC-BY-SA-4.0 |
+| `implement-patch` | trailofbits/skills | CC-BY-SA-4.0 |
+| `implementing-identity-verification-for-zero-trust` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-image-provenance-verification-with-cosign` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-jwt-signing-and-verification` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-patch-management-workflow` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-sigstore-for-software-signing` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `ios-clean` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `ios-qa` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `ios-sync` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `mobile-pentest` | awarexone/Agentic-Bug-Hunter | MIT |
+| `mutation-testing` | trailofbits/skills | CC-BY-SA-4.0 |
+| `network-appliance-offensive` | transilienceai/communitytools | MIT |
+| `pentest-engagement` | transilienceai/communitytools | MIT |
+| `prepare-regression` | trailofbits/skills | CC-BY-SA-4.0 |
+| `refactor-giant-component` | getshipready/ship-ready-skills | MIT |
+| `regression-hunt` | trailofbits/skills | CC-BY-SA-4.0 |
+| `regression-sweep` | transilienceai/communitytools | MIT |
+| `replay-regression` | trailofbits/skills | CC-BY-SA-4.0 |
+| `report-regressions` | trailofbits/skills | CC-BY-SA-4.0 |
+| `reproduce-bug` | trailofbits/skills | CC-BY-SA-4.0 |
+| `reproduce-regression` | trailofbits/skills | CC-BY-SA-4.0 |
+| `reverse-engineering` | transilienceai/communitytools | MIT |
+| `semgrep-rule-variant-creator` | trailofbits/skills | CC-BY-SA-4.0 |
+| `systematic-debugging` | obra/superpowers | MIT |
+| `test-audit` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `test-driven-development` | obra/superpowers | MIT |
+| `testing-cors-misconfiguration` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-for-broken-access-control` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-for-sensitive-data-exposure` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-handbook-generator` | trailofbits/skills | CC-BY-SA-4.0 |
+| `testing-ransomware-recovery-procedures` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `typescript-errors-fix` | getshipready/ship-ready-skills | MIT |
+| `ubicloud` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `validating-tpm-measured-boot-attestation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `vector-forge` | trailofbits/skills | CC-BY-SA-4.0 |
+| `verification-before-completion` | obra/superpowers | MIT |
+| `writing-lean-proofs` | trailofbits/skills | CC-BY-SA-4.0 |
+
+## review (126)
+
+| Skill | Source | License |
+|---|---|---|
+| `agentic-actions-auditor` | trailofbits/skills | CC-BY-SA-4.0 |
+| `agentic-app-audit` | awarexone/Agentic-Bug-Hunter | MIT |
+| `ai-ide-source-audit` | Mindgard/ai-ide-skills | CC-BY-SA-4.0 |
+| `analyzing-azure-activity-logs-for-threats` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-certificate-transparency-for-phishing` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-email-headers-for-phishing-investigation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-indicators-of-compromise` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-kubernetes-audit-logs` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-linux-audit-logs-for-intrusion` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-malware-family-relationships-with-malpedia` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-office365-audit-logs-for-compromise` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-outlook-pst-for-email-forensics` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-typosquatting-domains-with-dnstwist` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `api-rate-limit` | getshipready/ship-ready-skills | MIT |
+| `audit-augmentation` | trailofbits/skills | CC-BY-SA-4.0 |
+| `audit-context-building` | trailofbits/skills | CC-BY-SA-4.0 |
+| `audit-prep-assistant` | trailofbits/skills | CC-BY-SA-4.0 |
+| `auditing-azure-active-directory-configuration` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `auditing-entra-id-with-aadinternals` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `auditing-kubernetes-cluster-rbac` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `auditing-kubernetes-rbac-privilege-escalation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `auditing-mcp-servers-for-tool-poisoning` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `auditing-tls-certificate-transparency-logs` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `auditing-uefi-firmware-with-chipsec` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `backups-and-restore` | getshipready/ship-ready-skills | MIT |
+| `c-review` | trailofbits/skills | CC-BY-SA-4.0 |
+| `canary` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `ci-audit` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `code-review` | github/spec-kit | MIT |
+| `code-review-and-quality` | addyosmani/agent-skills | MIT |
+| `codex` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `collecting-threat-intelligence-with-misp` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-domain-persistence-with-dcsync` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-snort-ids-for-intrusion-detection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-suricata-for-network-monitoring` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-windows-event-logging-for-detection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `custom-domain-setup` | getshipready/ship-ready-skills | MIT |
+| `dependency-audit` | getshipready/ship-ready-skills | MIT |
+| `deploying-active-directory-honeytokens` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `deploying-cloud-deception-with-decoy-resources` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `deploying-cloudflare-access-for-zero-trust` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `deploying-decoy-files-for-ransomware-detection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `deploying-edr-agent-with-crowdstrike` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `deploying-honeytokens-and-canarytokens` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `deploying-osquery-for-endpoint-monitoring` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `deploying-palo-alto-prisma-access-zero-trust` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `deploying-ransomware-canary-files` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `deploying-software-defined-perimeter` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `deploying-tailscale-for-zero-trust-vpn` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-arp-poisoning-in-network-traffic` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-business-email-compromise` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-business-email-compromise-with-ai` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-email-account-compromise` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-mimikatz-execution-patterns` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `devex-review` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `differential-review` | trailofbits/skills | CC-BY-SA-4.0 |
+| `email-deliverability-smtp` | getshipready/ship-ready-skills | MIT |
+| `error-and-uptime-alerts` | getshipready/ship-ready-skills | MIT |
+| `export-and-run-locally` | getshipready/ship-ready-skills | MIT |
+| `finishing-a-development-branch` | obra/superpowers | MIT |
+| `firewall-review` | transilienceai/communitytools | MIT |
+| `github-workflow` | transilienceai/communitytools | MIT |
+| `graphql-audit` | awarexone/Agentic-Bug-Hunter | MIT |
+| `gstack-openclaw-ceo-review` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `gstack-review` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `hunting-for-data-staging-before-exfiltration` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-domain-fronting-c2-traffic` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-shadow-copy-deletion` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-spearphishing-indicators` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-unusual-network-connections` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-webshell-activity` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-alert-fatigue-reduction` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-browser-isolation-for-zero-trust` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-canary-tokens-for-network-intrusion` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-cloud-waf-rules` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-deception-based-detection-with-canarytoken` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-dragos-platform-for-ot-monitoring` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-email-sandboxing-with-proofpoint` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-file-integrity-monitoring-with-aide` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-honeypot-for-ransomware-detection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-honeytokens-for-breach-detection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-ics-firewall-with-tofino` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-identity-governance-with-sailpoint` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-immutable-backup-with-restic` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-network-deception-with-honeypots` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-network-intrusion-prevention-with-suricata` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-next-generation-firewall-with-palo-alto` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-privileged-access-management-with-cyberark` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-ransomware-backup-strategy` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-runtime-application-self-protection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-taxii-server-with-opentaxii` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-zero-trust-dns-with-nextdns` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-zero-trust-with-beyondcorp` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `infra` | transilienceai/communitytools | MIT |
+| `investigating-phishing-email-incident` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `land-and-deploy` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `landing-report` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `launch-post-drafts` | getshipready/ship-ready-skills | MIT |
+| `mcp-server-audit` | awarexone/Agentic-Bug-Hunter | MIT |
+| `meme-coin-audit` | awarexone/Agentic-Bug-Hunter | MIT |
+| `monitoring-darkweb-sources` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `monitoring-scada-modbus-traffic-anomalies` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `open-gstack-browser` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `panel-review` | trailofbits/skills | CC-BY-SA-4.0 |
+| `patching-bugs` | trailofbits/skills | CC-BY-SA-4.0 |
+| `preview-vs-prod` | getshipready/ship-ready-skills | MIT |
+| `public-env-audit` | getshipready/ship-ready-skills | MIT |
+| `receiving-code-review` | obra/superpowers | MIT |
+| `requesting-code-review` | obra/superpowers | MIT |
+| `review` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `review-pr` | trailofbits/skills | CC-BY-SA-4.0 |
+| `review-walkthrough` | trailofbits/skills | CC-BY-SA-4.0 |
+| `rust-review` | trailofbits/skills | CC-BY-SA-4.0 |
+| `second-opinion` | trailofbits/skills | CC-BY-SA-4.0 |
+| `seo-metadata` | getshipready/ship-ready-skills | MIT |
+| `setup-deploy` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `ship` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `ship-ready-quick-scan` | getshipready/ship-ready-skills | MIT |
+| `ship-ready-start-here` | getshipready/ship-ready-skills | MIT |
+| `supply-chain-risk-auditor` | trailofbits/skills | CC-BY-SA-4.0 |
+| `trailmark-review-gate` | trailofbits/skills | CC-BY-SA-4.0 |
+| `transactional-email-setup` | getshipready/ship-ready-skills | MIT |
+| `validating-backup-integrity-for-recovery` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `web3-audit` | awarexone/Agentic-Bug-Hunter | MIT |
+| `writing-skills` | obra/superpowers | MIT |
+| `zeroize-audit` | trailofbits/skills | CC-BY-SA-4.0 |
+
+## security (408)
+
+| Skill | Source | License |
+|---|---|---|
+| `abusing-dpapi-for-credential-access` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `abusing-shadow-credentials-for-privesc` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `admin-role-setup` | getshipready/ship-ready-skills | MIT |
+| `agent-delete-guard` | getshipready/ship-ready-skills | MIT |
+| `agentic-bug-hunter` | awarexone/Agentic-Bug-Hunter | MIT |
+| `ai-ide-attack-chains` | Mindgard/ai-ide-skills | CC-BY-SA-4.0 |
+| `algorand-vulnerability-scanner` | trailofbits/skills | CC-BY-SA-4.0 |
+| `analyzing-android-malware-with-apktool` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-apt-group-with-mitre-navigator` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-ethereum-smart-contract-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-heap-spray-exploitation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-ios-app-security-with-objection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-linux-system-artifacts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-malicious-url-with-urlscan` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-network-packets-with-scapy` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-persistence-mechanisms-in-linux` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-ransomware-leak-site-intelligence` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-sbom-for-supply-chain-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-security-logs-with-splunk` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-supply-chain-malware-artifacts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-threat-actor-ttps-with-mitre-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-threat-actor-ttps-with-mitre-navigator` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-web-server-logs-for-intrusion` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `analyzing-windows-event-logs-in-splunk` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `api-security` | transilienceai/communitytools | MIT |
+| `argus` | awarexone/Agentic-Bug-Hunter | MIT |
+| `attack-path-stitcher` | transilienceai/communitytools | MIT |
+| `attacking-entra-id-with-roadtools` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `attacking-oauth-with-device-code-phishing` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `auditing-aws-s3-bucket-permissions` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `auditing-foundry-smart-contract-security` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `auditing-gcp-iam-permissions` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `auditing-terraform-infrastructure-for-security` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `auth-redirect-urls` | getshipready/ship-ready-skills | MIT |
+| `authenticated-session-acquisition` | transilienceai/communitytools | MIT |
+| `authentication` | transilienceai/communitytools | MIT |
+| `bb-methodology` | awarexone/Agentic-Bug-Hunter | MIT |
+| `blockchain-security` | transilienceai/communitytools | MIT |
+| `bug-bounty` | awarexone/Agentic-Bug-Hunter | MIT |
+| `bugcrowd-reporting` | awarexone/Agentic-Bug-Hunter | MIT |
+| `building-attack-pattern-library-from-cti-reports` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-vulnerability-aging-and-sla-tracking` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-vulnerability-dashboard-with-defectdojo` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-vulnerability-exception-tracking-system` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `building-vulnerability-scanning-workflow` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `burpsuite-project-parser` | trailofbits/skills | CC-BY-SA-4.0 |
+| `bypassing-authentication-with-forced-browsing` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `cairo-vulnerability-scanner` | trailofbits/skills | CC-BY-SA-4.0 |
+| `careful` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `cicd-security` | awarexone/Agentic-Bug-Hunter | MIT |
+| `client-reverse` | awarexone/Agentic-Bug-Hunter | MIT |
+| `client-side` | transilienceai/communitytools | MIT |
+| `cloud-containers` | transilienceai/communitytools | MIT |
+| `cloud-defense` | transilienceai/communitytools | MIT |
+| `code-improver` | trailofbits/skills | CC-BY-SA-4.0 |
+| `conducting-api-security-testing` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-external-reconnaissance-with-osint` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-full-scope-red-team-engagement` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-internal-reconnaissance-with-bloodhound-ce` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-man-in-the-middle-attack-simulation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `conducting-pass-the-ticket-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-active-directory-tiered-model` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-certificate-authority-with-openssl` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-ldap-security-hardening` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-multi-factor-authentication-with-duo` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-oauth2-authorization-flow` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `configuring-tls-1-3-for-secure-communications` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `constant-time-analysis` | trailofbits/skills | CC-BY-SA-4.0 |
+| `continuous-llm-red-teaming-with-promptfoo` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `correlating-security-events-in-qradar` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `correlating-threat-campaigns` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `cosmos-vulnerability-scanner` | trailofbits/skills | CC-BY-SA-4.0 |
+| `cryptography` | transilienceai/communitytools | MIT |
+| `cve-poc-generator` | transilienceai/communitytools | MIT |
+| `cvss-scoring` | trailofbits/skills | CC-BY-SA-4.0 |
+| `defending-llms-with-guardrails` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-anomalies-in-industrial-control-systems` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-anomalous-authentication-patterns` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-api-enumeration-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-attacks-on-historian-servers` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-attacks-on-scada-systems` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-aws-guardduty-findings-automation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-bluetooth-low-energy-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-broken-object-property-level-authorization` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-cloud-threats-with-guardduty` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-credential-dumping-techniques` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-cryptomining-in-cloud` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-dcsync-attack-in-active-directory` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-deepfake-audio-in-vishing-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-dependency-confusion` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-dll-sideloading-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-dnp3-protocol-anomalies` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-email-forwarding-rules-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-fileless-attacks-on-endpoints` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-golden-ticket-attacks-in-kerberos-logs` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-indirect-prompt-injection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-kerberoasting-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-living-off-the-land-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-modbus-command-injection-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-model-extraction-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-ntlm-relay-with-event-correlation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-oauth-token-theft` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-pass-the-hash-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-pass-the-ticket-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-privilege-escalation-attempts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-process-injection-techniques` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-qr-code-phishing-with-email-security` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-secure-boot-bypass` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-serverless-function-injection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-shadow-it-cloud-usage` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-sql-injection-via-waf-logs` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-stuxnet-style-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-supply-chain-attacks-in-ci-cd` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-suspicious-oauth-application-consent` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-t1055-process-injection-with-sysmon` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `detecting-typosquatting-packages-in-npm-pypi` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `dfir` | transilienceai/communitytools | MIT |
+| `diagnosing-superpowers` | obra/superpowers | MIT |
+| `digital-twin` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `doctor` | soyenriquerocha/agente-pagokit | MIT |
+| `edge-function-auth` | getshipready/ship-ready-skills | MIT |
+| `emulating-cloud-attacks-with-stratus-red-team` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `entry-point-analyzer` | trailofbits/skills | CC-BY-SA-4.0 |
+| `eradicating-malware-from-infected-systems` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `executing-active-directory-attack-simulation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `executing-nist-rmf-authorization-to-operate` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-active-directory-certificate-services-esc1` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-active-directory-with-bloodhound` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-adcs-with-certipy` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-api-injection-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-aws-with-pacu` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-bgp-hijacking-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-broken-function-level-authorization` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-broken-link-hijacking` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-constrained-delegation-abuse` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-deeplink-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-excessive-data-exposure-in-api` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-http-request-smuggling` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-idor-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-insecure-data-storage-in-mobile` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-insecure-deserialization` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-ipv6-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-jwt-algorithm-confusion-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-kerberoasting-with-impacket` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-mass-assignment-in-rest-apis` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-ms17-010-eternalblue-vulnerability` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-nopac-cve-2021-42278-42287` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-nosql-injection-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-oauth-misconfiguration` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-prototype-pollution-in-javascript` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-race-condition-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-server-side-request-forgery` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-sql-injection-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-template-injection-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-type-juggling-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-websocket-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `exploiting-zerologon-vulnerability-cve-2020-1472` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `firebase-apk-scanner` | trailofbits/skills | CC-BY-SA-4.0 |
+| `fp-check` | trailofbits/skills | CC-BY-SA-4.0 |
+| `freeze` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `generating-and-analyzing-sboms` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `gh-cli` | trailofbits/skills | CC-BY-SA-4.0 |
+| `gstack` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `guard` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `hardening-docker-containers-for-production` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hardening-docker-daemon-configuration` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hardening-linux-endpoint-with-cis-benchmark` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hardening-windows-endpoint-with-cis-benchmark` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-credential-stuffing-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-dcsync-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-ntlm-relay-attacks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-process-injection-techniques` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-supply-chain-compromise` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-for-t1098-account-manipulation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `hunting-saas-sso-token-abuse` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-aes-encryption-for-data-at-rest` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-anti-phishing-training-program` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-api-gateway-security-controls` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-api-key-security-controls` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-api-schema-validation-security` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-api-security-posture-management` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-api-security-testing-with-42crunch` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-aqua-security-for-container-scanning` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-attack-path-analysis-with-xm-cyber` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-attack-surface-management` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-aws-iam-permission-boundaries` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-aws-nitro-enclave-security` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-aws-security-hub` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-aws-security-hub-compliance` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-bgp-security-with-rpki` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-cloud-security-posture-management` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-cloud-trail-log-analysis` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-cloud-vulnerability-posture-management` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-conduit-security-for-ot-remote-access` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-continuous-security-validation-with-bas` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-delinea-secret-server-for-pam` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-devsecops-security-scanning` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-digital-signatures-with-ed25519` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-dmarc-dkim-spf-email-security` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-ebpf-security-monitoring` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-endpoint-detection-with-wazuh` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-epss-score-for-vulnerability-prioritization` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-gcp-binary-authorization` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-gcp-organization-policy-constraints` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-gcp-vpc-firewall-rules` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-github-advanced-security-for-code-scanning` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-google-workspace-admin-security` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-google-workspace-phishing-protection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-hardware-security-key-authentication` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-hashicorp-vault-dynamic-secrets` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-hipaa-security-rule-safeguards` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-iec-62443-security-zones` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-infrastructure-as-code-security-scanning` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-iso-27001-information-security-management` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-kubernetes-pod-security-standards` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-llm-guardrails-for-security` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-microsegmentation-with-guardicore` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-mimecast-targeted-attack-protection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-mitre-attack-coverage-mapping` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-mtls-for-zero-trust-services` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-network-access-control` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-network-segmentation-with-firewall-zones` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-network-traffic-analysis-with-arkime` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-ot-network-traffic-analysis-with-nozomi` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-passwordless-auth-with-microsoft-entra` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-passwordless-authentication-with-fido2` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-pod-security-admission-controller` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-privileged-session-monitoring` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-proofpoint-email-security-gateway` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-rapid7-insightvm-for-scanning` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-rbac-hardening-for-kubernetes` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-runtime-security-with-tetragon` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-secret-scanning-with-gitleaks` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-secrets-management-with-vault` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-secrets-scanning-in-ci-cd` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-security-chaos-engineering` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-security-information-sharing-with-stix2` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-security-monitoring-with-datadog` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-soar-automation-with-phantom` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-supply-chain-security-with-in-toto` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-threat-modeling-with-mitre-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-usb-device-control-policy` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-vulnerability-management-with-greenbone` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-vulnerability-remediation-sla` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-vulnerability-sla-breach-alerting` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-web-application-logging-with-modsecurity` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-zero-knowledge-proof-for-authentication` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-zero-standing-privilege-with-cyberark` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-zero-trust-for-saas-applications` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-zero-trust-in-cloud` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-zero-trust-network-access` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-zero-trust-network-access-with-zscaler` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `implementing-zero-trust-with-hashicorp-boundary` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `infrastructure` | transilienceai/communitytools | MIT |
+| `injection` | transilienceai/communitytools | MIT |
+| `integrating-dast-with-owasp-zap-in-pipeline` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `integrating-sast-into-github-actions-pipeline` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `investigating-ransomware-attack-artifacts` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `johnwick` | awarexone/Agentic-Bug-Hunter | MIT |
+| `jsmax` | awarexone/Agentic-Bug-Hunter | MIT |
+| `leaked-key-rotation` | getshipready/ship-ready-skills | MIT |
+| `llm-redteam` | awarexone/Agentic-Bug-Hunter | MIT |
+| `mapping-attack-paths-with-bloodhound-ce` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `mapping-mitre-attack-techniques` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `mass-delete-guard` | getshipready/ship-ready-skills | MIT |
+| `mermaid-to-proverif` | trailofbits/skills | CC-BY-SA-4.0 |
+| `mobile-security` | transilienceai/communitytools | MIT |
+| `modern-cpp` | trailofbits/skills | CC-BY-SA-4.0 |
+| `moving-laterally-with-netexec` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `oauth-callback-fix` | getshipready/ship-ready-skills | MIT |
+| `operating-havoc-c2` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `operating-sliver-c2` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `orchestrating-llm-attacks-with-pyrit` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `osint` | transilienceai/communitytools | MIT |
+| `pci-secure-software` | transilienceai/communitytools | MIT |
+| `performing-active-directory-forest-trust-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-active-directory-vulnerability-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-agentless-vulnerability-scanning` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-api-security-testing-with-postman` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-arp-spoofing-attack-simulation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-authenticated-scan-with-openvas` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-authenticated-vulnerability-scan` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-bandwidth-throttling-attack-simulation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-binary-exploitation-analysis` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-blind-ssrf-exploitation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-bluetooth-security-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-clickjacking-attack-test` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-container-image-hardening` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-container-security-scanning-with-trivy` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-content-security-policy-bypass` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-csrf-attack-simulation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-docker-bench-security-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-endpoint-vulnerability-remediation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-gcp-security-assessment-with-forseti` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-graphql-depth-limit-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-graphql-introspection-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-graphql-security-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-hardware-security-module-integration` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-http-parameter-pollution-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ios-app-security-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-iot-security-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-jwt-none-algorithm-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-kerberoasting-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-kubernetes-etcd-security-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-oauth-scope-minimization-review` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-oil-gas-cybersecurity-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ot-network-security-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ot-vulnerability-assessment-with-claroty` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ot-vulnerability-scanning-safely` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-packet-injection-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-plc-firmware-security-analysis` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-power-grid-cybersecurity-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-s7comm-protocol-security-analysis` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-scada-hmi-security-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-second-order-sql-injection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-security-headers-audit` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-serverless-function-security-review` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-soap-web-service-security-testing` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ssl-stripping-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ssl-tls-security-assessment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-ssrf-vulnerability-exploitation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-supply-chain-attack-simulation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-vlan-hopping-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-vulnerability-scanning-with-nessus` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-web-application-vulnerability-triage` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-web-cache-deception-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-web-cache-poisoning-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `performing-wireless-security-assessment-with-kismet` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `post-exploiting-microsoft-graph-with-graphrunner` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `prioritizing-vulnerabilities-with-cvss-scoring` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `prompt-injection-chains` | Mindgard/ai-ide-skills | CC-BY-SA-4.0 |
+| `protect-routes-nextjs` | getshipready/ship-ready-skills | MIT |
+| `prove-patch` | trailofbits/skills | CC-BY-SA-4.0 |
+| `reconnaissance` | transilienceai/communitytools | MIT |
+| `recovering-from-ransomware-attack` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `red-teaming-llms-with-garak` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `risk-prioritiser` | transilienceai/communitytools | MIT |
+| `rls-policy-writer` | getshipready/ship-ready-skills | MIT |
+| `rls-quick-check` | getshipready/ship-ready-skills | MIT |
+| `scanning-infrastructure-with-nessus` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `scrape` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `secret-leak-check` | getshipready/ship-ready-skills | MIT |
+| `securing-agentic-ai-tool-invocation` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `securing-api-gateway-with-aws-waf` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `securing-aws-iam-permissions` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `securing-aws-lambda-execution-roles` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `securing-azure-with-microsoft-defender` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `securing-container-registry-images` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `securing-container-registry-with-harbor` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `securing-github-actions-workflows` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `securing-helm-chart-deployments` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `securing-historian-server-in-ot-environment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `securing-kubernetes-on-cloud` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `securing-remote-access-to-ot-environment` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `securing-serverless-functions` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `security` | transilienceai/communitytools | MIT |
+| `security-engineering` | dragonGR/claude-skills | MIT |
+| `security-headers` | getshipready/ship-ready-skills | MIT |
+| `semgrep-rule-creator` | trailofbits/skills | CC-BY-SA-4.0 |
+| `server-side` | transilienceai/communitytools | MIT |
+| `service-role-split` | getshipready/ship-ready-skills | MIT |
+| `setup-browser-cookies` | garrytan/gstack | MIT (per-component notes in licenses/) |
+| `sharp-edges` | trailofbits/skills | CC-BY-SA-4.0 |
+| `skill-improver` | trailofbits/skills | CC-BY-SA-4.0 |
+| `solana-vulnerability-scanner` | trailofbits/skills | CC-BY-SA-4.0 |
+| `source-code-scanning` | transilienceai/communitytools | MIT |
+| `ssrf-url-fetch-guard` | getshipready/ship-ready-skills | MIT |
+| `substrate-vulnerability-scanner` | trailofbits/skills | CC-BY-SA-4.0 |
+| `system` | transilienceai/communitytools | MIT |
+| `taint-trace` | trailofbits/skills | CC-BY-SA-4.0 |
+| `tax-advisor` | soyenriquerocha/agente-pagokit | MIT |
+| `teams-multitenant-rls` | getshipready/ship-ready-skills | MIT |
+| `techstack-identification` | transilienceai/communitytools | MIT |
+| `testing-android-intents-for-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-api-authentication-weaknesses` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-api-for-broken-object-level-authorization` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-api-for-mass-assignment-vulnerability` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-api-security-with-owasp-top-10` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-for-business-logic-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-for-email-header-injection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-for-host-header-injection` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-for-json-web-token-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-for-open-redirect-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-for-system-prompt-leakage` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-for-xml-injection-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-for-xss-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-for-xss-vulnerabilities-with-burpsuite` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-for-xxe-injection-vulnerabilities` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-jwt-token-security` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-mobile-api-authentication` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-oauth2-implementation-flaws` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-prompt-injection-in-rag-pipelines` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `testing-websocket-api-security` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `ton-vulnerability-scanner` | trailofbits/skills | CC-BY-SA-4.0 |
+| `trailmark` | trailofbits/skills | CC-BY-SA-4.0 |
+| `trailmark-finding-triage` | trailofbits/skills | CC-BY-SA-4.0 |
+| `trailmark-structural` | trailofbits/skills | CC-BY-SA-4.0 |
+| `trailmark-variant-neighborhood` | trailofbits/skills | CC-BY-SA-4.0 |
+| `triaging-security-alerts-in-splunk` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `triaging-security-incident` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `triaging-security-incident-with-ir-playbook` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `triaging-vulnerabilities-with-ssvc-framework` | mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 |
+| `variant-analysis` | trailofbits/skills | CC-BY-SA-4.0 |
+| `vulnerability-triage-brocards` | trailofbits/skills | CC-BY-SA-4.0 |
+| `web2-vuln-classes` | awarexone/Agentic-Bug-Hunter | MIT |
+| `wycheproof` | trailofbits/skills | CC-BY-SA-4.0 |
+| `xss-sanitize` | getshipready/ship-ready-skills | MIT |
+| `yara-rule-authoring` | trailofbits/skills | CC-BY-SA-4.0 |

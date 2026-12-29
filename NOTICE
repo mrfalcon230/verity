@@ -1,0 +1,46 @@
+# NOTICE — Verity
+
+This project ships a skills library under `knowledge/skills-library/`. Every file there is a verbatim copy of an upstream skill with a header recording its source, license and upstream push date.
+
+## Vendored sources
+
+| Repository | License | Skills |
+|---|---|---|
+| https://github.com/obra/superpowers | MIT | 15 |
+| https://github.com/github/spec-kit | MIT | 2 |
+| https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | MIT | 7 |
+| https://github.com/garrytan/gstack | MIT (per-component notes in licenses/) | 75 |
+| https://github.com/getshipready/ship-ready-skills | MIT | 55 |
+| https://github.com/soyenriquerocha/agente-pagokit | MIT | 8 |
+| https://github.com/mukul975/Anthropic-Cybersecurity-Skills | Apache-2.0 | 819 |
+| https://github.com/transilienceai/communitytools | MIT | 48 |
+| https://github.com/trailofbits/skills | CC-BY-SA-4.0 | 102 |
+| https://github.com/Mindgard/ai-ide-skills | CC-BY-SA-4.0 | 8 |
+| https://github.com/awarexone/Agentic-Bug-Hunter | MIT | 26 |
+
+Total vendored files: **1213**.
+
+## Verified but not vendored
+
+| Repository | Reason |
+|---|---|
+| YOUSSEFELJAYAD/claude-payment-orchestrator | 404 Not Found -> does not exist |
+| oktsec/security-review | no license file -> described only, not vendored |
+| Eyadkelleh/awesome-skills-security | no license -> excluded |
+| securityfortech/awesome-security-skills | no license -> excluded |
+| IIE-VARAS/awesome-vulnerability-detection-skills | no license -> excluded |
+| hainrixz/agente-pagokit | renamed -> soyenriquerocha/agente-pagokit (counted under the new name) |
+| anthropics/skills | no license file -> verified but not vendored |
+| finfin/awesome-frontend-skills | no license -> excluded |
+| ComposioHQ/awesome-claude-skills | no license -> excluded |
+| hesreallyhim/awesome-claude-code | NOASSERTION license -> excluded until clarified |
+
+## Payloads
+
+Skills with wordlists or injection payloads live under `knowledge/skills-library/payloads/` and are reference only; nothing loads and executes them.
+
+## Provenance
+
+Verity is the renamed continuation of the CodeDuel V3 project. The name change is
+cosmetic: the code, the proof rule and the skills library came from there.
+The `verity/layers/` modules were absorbed from the CodeDuel V8 package.

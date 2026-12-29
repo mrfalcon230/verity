@@ -1,0 +1,93 @@
+{
+  "note_ar": "كل سطر هنا اتقرأ من GitHub API أو صفحة الريبو نفسها في التشغيل ده. اللي ملقيناش رخصته متسجل صراحة إنها مش متأكدة، ومفيش ريبو متخيل.",
+  "note_en": "Every entry was read from the GitHub API or the repository page during this run. Where a licence could not be established it says so. No invented repositories.",
+  "fetched_at": "2026-12-29",
+  "skills": [
+    {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "purpose": "Agent Skills format and reference skills (SKILL.md + bundled scripts)",
+      "stars": 213244,
+      "last_push": "2026-12-22",
+      "license": "no licence line found on the repository page or the API licence endpoint",
+      "license_verified": false,
+      "use_in_v3": "shape of our skill files: SKILL.md + references + scripts"
+    },
+    {
+      "name": "letta-ai/letta",
+      "url": "https://github.com/letta-ai/letta",
+      "purpose": "Stateful agents with long-term memory (memory blocks, recall/archival)",
+      "stars": 25857,
+      "last_push": "2026-10-18",
+      "license": "Apache-2.0",
+      "license_verified": true,
+      "use_in_v3": "design reference for the run transcript + evidence memory"
+    },
+    {
+      "name": "mem0ai/mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "purpose": "Memory layer for agents (extract, store, retrieve facts)",
+      "stars": 71112,
+      "last_push": "2026-12-16",
+      "license": "Apache-2.0",
+      "license_verified": true,
+      "use_in_v3": "pattern for carrying findings across rounds"
+    },
+    {
+      "name": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "purpose": "Graph/state-machine orchestration for multi-agent loops",
+      "stars": 46933,
+      "last_push": "2026-12-29",
+      "license": "MIT",
+      "license_verified": true,
+      "use_in_v3": "the round/state model in duel.py mirrors this idea (no dependency added)"
+    },
+    {
+      "name": "crewAIInc/crewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "purpose": "Role-based multi-agent teams (red team / blue team split)",
+      "stars": 62363,
+      "last_push": "2026-12-28",
+      "license": "not read in this run",
+      "license_verified": false,
+      "use_in_v3": "role split between red-whitebox, red-blackbox and blue"
+    },
+    {
+      "name": "stripe/stripe-python",
+      "url": "https://github.com/stripe/stripe-python",
+      "purpose": "Official Stripe server SDK (payments knowledge source)",
+      "stars": 2066,
+      "last_push": "2026-12-27",
+      "license": "not read in this run",
+      "license_verified": false,
+      "use_in_v3": "payments knowledge for checkout logic checks"
+    },
+    {
+      "name": "OWASP/ASVS",
+      "url": "https://github.com/OWASP/ASVS",
+      "purpose": "Application Security Verification Standard",
+      "stars": 3934,
+      "last_push": "2026-12-08",
+      "license": "not read in this run",
+      "license_verified": false,
+      "use_in_v3": "categories used to name findings"
+    },
+    {
+      "name": "tailwindlabs/tailwindcss",
+      "url": "https://github.com/tailwindlabs/tailwindcss",
+      "purpose": "Utility CSS framework (front-end knowledge source)",
+      "stars": 99331,
+      "last_push": "2026-12-09",
+      "license": "not read in this run",
+      "license_verified": false,
+      "use_in_v3": "not used yet - report uses hand-written CSS"
+    }
+  ],
+  "not_verified_excluded": [
+    {"name": "paypal/PayPal-Python-SDK", "reason": "GitHub API returned CRAWL_NOT_FOUND for this path - repository not confirmed, so it is not listed as a source"},
+    {"name": "paymob (GitHub)", "reason": "GitHub search returned no result body in this run - not confirmed"},
+    {"name": "fawry (GitHub)", "reason": "GitHub search returned no result body in this run - not confirmed"},
+    {"name": "OWASP/wstg", "reason": "fetch returned an empty body in this run - not confirmed"}
+  ]
+}
