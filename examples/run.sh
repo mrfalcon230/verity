@@ -4,5 +4,9 @@
 # The report lands in runs/duel-<timestamp>/report.html
 set -euo pipefail
 cd "$(dirname "$0")/.."
-TARGET="${1:-targets/lab}"
-python3 -m verity duel --target "$TARGET" --rounds 2 --lang ar
+if [ "$#" -lt 1 ]; then
+  echo "usage: ./examples/run.sh /path/to/project [--rounds N] [--lang en]" >&2
+  exit 2
+fi
+TARGET="$1"; shift
+python3 -m verity duel --target "$TARGET" --rounds 2 "$@"
