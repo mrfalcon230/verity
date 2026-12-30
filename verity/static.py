@@ -315,6 +315,38 @@ RULES: list[dict[str, Any]] = [
 ]
 
 
+# A rule belongs to the language it was written for. Running the Python rules
+# over PHP produced invented "high" IDOR findings on Laravel controllers
+# (Order::query() matched py-idor), which is the one thing a proof-first tool
+# must never do: a false high is a claim without proof.
+LANG_BY_PREFIX: dict[str, set[str]] = {
+    "php": {"php"},
+    "next": {"javascript", "typescript"},
+    "js": {"javascript", "typescript"},
+    "py": {"python"},
+}
+
+EXT_LANG: dict[str, str] = {
+    ".py": "python",
+    ".php": "php",
+    ".js": "javascript",
+    ".jsx": "javascript",
+    ".mjs": "javascript",
+    ".cjs": "javascript",
+    ".ts": "typescript",
+    ".tsx": "typescript",
+}
+
+
+def rule_langs(rule_id: str) -> set[str]:
+    """Languages a rule may run on. Empty means language-agnostic."""
+    return LANG_BY_PREFIX.get(rule_id.split("-", 1)[0], set())
+
+
+def file_lang(entry: dict[str, Any]) -> str:
+    return EXT_LANG.get(str(entry.get("ext", "")).lower(), "")
+
+
 def _snippet(text: str, start: int, radius: int = 90) -> str:
     lo = max(0, start - radius)
     hi = min(len(text), start + radius)
@@ -325,11 +357,16 @@ def scan(root: str) -> dict[str, Any]:
     files = recon.list_files(root)
     code = recon.code_files(root, files)
     candidates: list[dict[str, Any]] = []
+    langs_by_rule = {rule["id"]: rule_langs(rule["id"]) for rule in RULES}
     for entry in code:
         text = recon.read_text(entry["abs"])
         if not text:
             continue
+        lang = file_lang(entry)
         for rule in RULES:
+            required_langs = langs_by_rule[rule["id"]]
+            if required_langs and lang not in required_langs:
+                continue
             scoped = rule.get("file_scoped")
             if scoped and not entry["path"].endswith(scoped):
                 continue

@@ -4,7 +4,7 @@ from types import SimpleNamespace
 from xml.etree.ElementTree import ParseError
 from html import escape
 import argparse,json,statistics,sys,tempfile,webbrowser
-from . import advisor,ledger,arena,agentflow,console,engineering,visualqa
+from . import advisor,arena,agentflow,console,engineering,visualqa
 from .arena import doc,need,save
 from .performance import number
 
@@ -166,7 +166,7 @@ def main(argv):
         elif a.op=='launch':r=launch(a.project,a.profile,a.parent,a.accent)
         elif a.op=='architecture':r=advisor.architecture(a.project,a.threshold)
         elif a.op=='design':r=advisor.design(a.profile,a.out,a.accent,a.task)
-        elif a.op=='wallet':r=ledger.reconcile(doc(a.file))
+        elif a.op=='wallet':need(False,'The wallet layer is not included in this build')
         elif a.op=='benchmark':r=benchmark(a.file)
         else:r=visual(a.before,a.after,a.out,a.percent)
         print(json.dumps(r,ensure_ascii=False,indent=2))

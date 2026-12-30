@@ -270,12 +270,37 @@ def find_secrets(root: str, files: list[dict[str, Any]]) -> list[dict[str, Any]]
 
 ENV_SECRET_NAME = re.compile(r"(SECRET|PASSWORD|PASS|KEY|TOKEN|PRIVATE)", re.I)
 
+# Example files ship placeholders on purpose. Counting them as secrets made a
+# stock Laravel .env.example report three "secrets" (REDIS_PASSWORD=null,
+# MAIL_PASSWORD=null, PAYMENT_WEBHOOK_SECRET=...) on a public repo.
+ENV_EXAMPLE_SUFFIXES = (".example", ".sample", ".dist", ".template", ".tmpl")
+
+ENV_PLACEHOLDERS = {
+    "null", "none", "nil", "false", "true", "changeme", "change-me", "change_me",
+    "todo", "tbd", "secret", "password", "pass", "your-key", "your-key-here",
+    "xxx", "xxxx", "***", "0", "-",
+}
+
+
+def is_placeholder_value(value: str) -> bool:
+    """True when an env value is empty or an obvious stand-in, not a secret."""
+    v = value.strip().strip('"').strip("'").strip().lower()
+    if not v:
+        return True
+    if v in ENV_PLACEHOLDERS:
+        return True
+    if v.startswith(("<", "${", "{{", "%(", "your_", "your-", "xxx", "***")):
+        return True
+    return set(v) <= set("*x0-_. ")
+
 
 def find_env_secrets(root: str, files: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Report that a secret exists and where it lives. Never the value."""
     hits: list[dict[str, Any]] = []
     for entry in files:
         name = os.path.basename(entry["path"])
+        if name.lower().endswith(ENV_EXAMPLE_SUFFIXES):
+            continue
         if not (name.startswith(".env") or entry["ext"] in (".ini", ".cfg")):
             continue
         text = read_text(entry["abs"])
@@ -285,6 +310,8 @@ def find_env_secrets(root: str, files: list[dict[str, Any]]) -> list[dict[str, A
             key, value = line.split("=", 1)
             key, value = key.strip(), value.strip().strip('"').strip("'")
             if not value or not ENV_SECRET_NAME.search(key):
+                continue
+            if is_placeholder_value(value):
                 continue
             if key.upper() in ("APP_ENV", "LOG_CHANNEL", "CACHE_DRIVER", "QUEUE_CONNECTION"):
                 continue
