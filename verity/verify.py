@@ -12,6 +12,7 @@ from dataclasses import dataclass, field
 from typing import Any
 
 from .evidence import EvidenceStore, read_artifact, sha256_of
+from .csrf import is_csrf_rejection
 from .httpc import Response
 
 
@@ -62,6 +63,18 @@ def verify(kind: str, result: AttemptResult, store: EvidenceStore) -> dict[str, 
             "verdict": "ERROR",
             "checks": [_check("server_answered", False,
                               "the attack request got no HTTP response (status 0)")],
+            "artifacts": [],
+        }
+
+    # A form guard refusing the POST is a gap in the harness, not a protection
+    # in the app: the request never reached the code under test. Reporting it
+    # as FAILED let an untested attack read as "nothing here".
+    csrf_note = is_csrf_rejection(attack)
+    if csrf_note:
+        return {
+            "verdict": "NOT_TESTABLE",
+            "checks": [_check("csrf_token_presented", False,
+                              csrf_note + " (tool gap: the app's token was not accepted)")],
             "artifacts": [],
         }
 
@@ -180,11 +193,22 @@ def verify(kind: str, result: AttemptResult, store: EvidenceStore) -> dict[str, 
         attempts = int(result.artifacts.get("attempts", 0) or 0)
         throttled = int(result.artifacts.get("throttled", 0) or 0)
         answered = int(result.artifacts.get("answered", 0) or 0)
+        reached = int(result.artifacts.get("reached", 0) or 0)
+        statuses = result.artifacts.get("statuses") or []
+        if reached == 0:
+            # Nothing reached the login logic: the answer came from a guard.
+            return {
+                "verdict": "NOT_TESTABLE",
+                "checks": [_check("attempts_reached_login", False,
+                                  f"0/{attempts} attempts reached the login logic "
+                                  f"(statuses {sorted(set(statuses))}); a guard answered, "
+                                  f"so this says nothing about throttling")],
+                "artifacts": [],
+            }
         checks.append(_check("server_answered", answered >= 10,
                              f"{answered}/{attempts} attempts got an HTTP response"))
         checks.append(_check("attempts_performed", attempts >= 30,
                              f"{attempts} login attempts (fewer cannot clear a 20/min limiter)"))
-        reached = int(result.artifacts.get("reached", 0) or 0)
         checks.append(_check("attempts_reached_login", reached >= 10,
                              f"{reached} attempts reached the login logic "
                              f"(419 = CSRF rejection proves nothing about throttling)"))

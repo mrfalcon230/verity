@@ -47,14 +47,13 @@ CHAINS: list[dict[str, Any]] = [
 
 
 def _get(ctx: RunContext, path: str, headers: dict | None = None) -> Response:
-    return request("GET", ctx.base_url + path, headers=headers or {},
-                   limiter=ctx.limiter, budget=ctx.budget)
+    return ctx.http().get(path, headers=headers)
 
 
 def _post(ctx: RunContext, path: str, body: str, headers: dict | None = None) -> Response:
-    hdrs = {"Content-Type": "application/x-www-form-urlencoded", **(headers or {})}
-    return request("POST", ctx.base_url + path, body=body, headers=hdrs,
-                   limiter=ctx.limiter, budget=ctx.budget)
+    hdrs = dict(headers or {})
+    content_type = hdrs.pop("Content-Type", "application/x-www-form-urlencoded")
+    return ctx.http().post(path, body, content_type=content_type, headers=hdrs)
 
 
 def _save(ctx: RunContext, attempt_id: str, result: AttemptResult) -> AttemptResult:

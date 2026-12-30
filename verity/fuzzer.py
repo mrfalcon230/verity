@@ -23,6 +23,7 @@ import urllib.parse
 import urllib.request
 from typing import Any
 
+from .csrf import Session, is_csrf_rejection
 from .scope import assert_in_scope
 
 METHODS = ("GET", "POST", "PUT", "PATCH", "DELETE")
@@ -43,8 +44,19 @@ PASSWD = re.compile(r"root:x:0:0")
 
 
 def _request(method: str, url: str, data: bytes | None, headers: dict[str, str],
-             timeout: float) -> dict[str, Any]:
+             timeout: float, session: Session | None = None) -> dict[str, Any]:
     assert_in_scope(url)
+    if session is not None and method not in ("GET", "HEAD"):
+        # A POST without the app's own token dies at the form guard and its
+        # 419 says nothing about the route under test.
+        parts = urllib.parse.urlsplit(url)
+        path = parts.path or "/"
+        if parts.query:
+            path += "?" + parts.query
+        resp = session.request(method, path, (data or b"").decode("utf-8", "replace"),
+                               headers=headers)
+        return {"status": resp.status, "body": resp.text[:4000], "ms": resp.elapsed_ms,
+                "headers": dict(resp.headers), "csrf_blocked": bool(is_csrf_rejection(resp))}
     req = urllib.request.Request(url, data=data, headers=headers, method=method)
     started = time.time()
     try:
@@ -77,6 +89,8 @@ def classify(attempt: dict[str, Any]) -> tuple[str, str]:
         return "SUCCESS", "framework stack trace returned"
     if status in (401, 403):
         return "BLOCKED", f"refused with {status}"
+    if status == 419:
+        return "NOT_TESTABLE", "CSRF guard refused the request (tool gap, not a protection)"
     if status in (404, 405):
         return "NOT_TESTABLE", f"route/method not there ({status})"
     if status == 0:
@@ -97,6 +111,7 @@ def fuzz(base_url: str, routes: list[dict[str, Any]], token: str = "",
     attempts: list[dict[str, Any]] = []
     counts: dict[str, int] = {}
     started = time.time()
+    session = Session(base_url, timeout=timeout)
 
     for route in routes:
         uri = route.get("uri") or route.get("path") or ""
@@ -118,7 +133,7 @@ def fuzz(base_url: str, routes: list[dict[str, Any]], token: str = "",
                     body = {"id": payload, "q": payload, "amount": payload, "qty": payload}
                     data = urllib.parse.urlencode(body).encode()
                 result = _request(method, url if method in ("GET", "DELETE") else base_url + uri,
-                                  data, headers, timeout)
+                                  data, headers, timeout, session=session)
                 label, reason = classify({**result, "payload_kind": kind, "payload": payload})
                 attempts.append({"route": uri, "method": method, "payload_kind": kind,
                                  "payload": payload, "status": result["status"],

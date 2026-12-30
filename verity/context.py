@@ -27,7 +27,16 @@ class RunContext:
     advisories: list[dict[str, Any]] = field(default_factory=list)
     canary_dir: str = ""
     started_at: float = field(default_factory=time.time)
+    session: Any = None                     # lazy csrf.Session: cookies + tokens
     _counter: Any = field(default_factory=lambda: itertools.count(1))
+
+    def http(self) -> Any:
+        """One client for the whole run: the session cookie and the CSRF token
+        have to survive between the warm-up GET and every later POST."""
+        if self.session is None:
+            from .csrf import Session
+            self.session = Session(self.base_url, limiter=self.limiter, budget=self.budget)
+        return self.session
 
     def next_attempt_id(self) -> str:
         return f"ATT-{next(self._counter):03d}"

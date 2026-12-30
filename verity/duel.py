@@ -234,7 +234,21 @@ def run(target_dir: str, rounds: int = 3, lang: str = "ar", silent: bool = False
         ctx.server.stop()
     final_confirmed = [k for k, f in ctx.findings.items() if f.verdict == "CONFIRMED"]
     final["confirmed"] = final_confirmed
-    clean = not final_confirmed
+    # A clean verdict needs attempts that actually reached the app. Without
+    # this guard, a run where every POST died at a form guard would report
+    # "clean" while testing nothing.
+    judged = [a for a in ctx.attempts if a.get("verdict") in ("CONFIRMED", "FAILED")]
+    coverage = {
+        "attempts": len(ctx.attempts),
+        "judged": len(judged),
+        "not_testable": len([a for a in ctx.attempts if a.get("verdict") == "NOT_TESTABLE"]),
+        "error": len([a for a in ctx.attempts if a.get("verdict") == "ERROR"]),
+        "csrf_blocked": len([a for a in ctx.attempts if a.get("status") == 419]),
+        "session": ctx.session.summary() if ctx.session is not None else {},
+    }
+    coverage["clean_claim_valid"] = bool(judged)
+    duel_log["coverage"] = coverage
+    clean = not final_confirmed and bool(judged)
     duel_log["rounds"].append(final)
     duel_log["clean"] = clean
     duel_log["findings"] = {k: f.as_dict() for k, f in ctx.findings.items()}

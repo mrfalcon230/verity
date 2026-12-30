@@ -129,11 +129,16 @@ def request(
         raw = conn.getresponse()
         data = raw.read()
         elapsed = int((time.monotonic() - started) * 1000)
+        # Every Set-Cookie line, kept apart: a joined dict value cannot be
+        # split back into cookies, and the session needs each one.
+        set_cookies = [value for key, value in raw.getheaders()
+                       if key.lower() == "set-cookie"]
         resp = Response(
             method=method, url=url, request_headers=hdrs, request_body=payload,
             status=raw.status,
             headers={k.lower(): v for k, v in raw.getheaders()},
             body=data, elapsed_ms=elapsed, raw_request_line=raw_line,
+            extra={"set_cookie": set_cookies},
         )
     except Exception as exc:  # noqa: BLE001 - network errors are data for the agent
         elapsed = int((time.monotonic() - started) * 1000)

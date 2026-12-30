@@ -15,6 +15,7 @@ import urllib.parse
 import urllib.request
 from typing import Any
 
+from .csrf import Session, is_csrf_rejection
 from .scope import assert_in_scope
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -29,10 +30,36 @@ def load_methodology() -> dict[str, Any]:
         return {"sources": [], "patterns": []}
 
 
+_SESSIONS: dict[str, Session] = {}
+
+
+def _session_for(base: str) -> Session:
+    if base not in _SESSIONS:
+        _SESSIONS[base] = Session(base, timeout=12.0)
+    return _SESSIONS[base]
+
+
 def _call(base: str, method: str, path: str, data: dict | None = None,
           headers: dict | None = None, json_body: Any = None, timeout: float = 12.0) -> dict:
     url = base + path
     assert_in_scope(url)
+    if method.upper() not in ("GET", "HEAD"):
+        # The app's own token and cookie: without them a guarded POST comes
+        # back 419 and the probe never reaches the logic it is testing.
+        session = _session_for(base)
+        if json_body is not None:
+            body = json.dumps(json_body)
+            content_type = "application/json"
+        else:
+            body = urllib.parse.urlencode(data or {})
+            content_type = "application/x-www-form-urlencoded"
+        started = time.time()
+        resp = session.request(method, path, body, headers={**(headers or {}),
+                                                            "Accept": "application/json"},
+                               content_type=content_type)
+        return {"status": resp.status, "body": resp.text[:3000],
+                "ms": int((time.time() - started) * 1000),
+                "csrf_blocked": bool(is_csrf_rejection(resp))}
     hdrs = {"User-Agent": "Verity-V3/3.0", "Accept": "application/json"}
     hdrs.update(headers or {})
     body = None
@@ -60,6 +87,8 @@ def _label(status: int, success: bool, reason: str) -> tuple[str, str]:
         return "SUCCESS", reason
     if "no impact" in reason:
         return "NO_FINDING", reason
+    if status == 419:
+        return "NOT_TESTABLE", "CSRF guard refused the request (tool gap, not a protection)"
     if status in (401, 403):
         return "BLOCKED", f"refused with {status}"
     if status in (404, 405) or status == 0:

@@ -161,6 +161,7 @@ class RedAgent:
     def sweep(self, round_no: int, plan: list[dict[str, Any]] | None = None) -> dict[str, Any]:
         plan = plan if plan is not None else self.plan()
         confirmed: list[str] = []
+        verdicts: dict[str, int] = {}
         for item in plan:
             kind = item["kind"]
             attempt_id = self.ctx.next_attempt_id()
@@ -207,6 +208,7 @@ class RedAgent:
                     "at": started,
                 }
                 self.ctx.log_attempt(record)
+                verdicts[verdict["verdict"]] = verdicts.get(verdict["verdict"], 0) + 1
                 if verdict["verdict"] == "CONFIRMED":
                     title_ar, title_en = TITLES.get(kind, (kind, kind))
                     finding = Finding(
@@ -237,4 +239,7 @@ class RedAgent:
                     if kind not in confirmed:
                         confirmed.append(kind)
         return {"agent": self.name, "round": round_no, "plan": len(plan),
-                "confirmed": confirmed, "attempts": len(plan)}
+                "confirmed": confirmed, "attempts": len(plan),
+                "verdicts": verdicts,
+                "not_testable": verdicts.get("NOT_TESTABLE", 0),
+                "session": self.ctx.http().summary() if self.ctx.session is not None else {}}
